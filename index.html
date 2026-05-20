@@ -1,0 +1,410 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      background:#222;
+      color:white;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 80px;
+    }
+
+    nav h2{
+      font-size:32px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#4da6ff;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      height:90vh;
+      background:#444;
+      color:white;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:0 80px;
+    }
+
+    .hero-text{
+      width:50%;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      font-size:22px;
+      line-height:1.6;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      padding:15px 35px;
+      background:#2d8cff;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0066cc;
+    }
+
+    .hero img{
+      width:400px;
+      border-radius:10px;
+    }
+
+    /* ABOUT SECTION */
+
+    .about{
+      background:white;
+      padding:80px;
+      display:flex;
+      align-items:center;
+      gap:60px;
+    }
+
+    .about img{
+      width:350px;
+      border-radius:10px;
+    }
+
+    .about-text h2{
+      font-size:42px;
+      margin-bottom:20px;
+    }
+
+    .line{
+      width:70px;
+      height:4px;
+      background:#2d8cff;
+      margin-bottom:25px;
+    }
+
+    .about-text p{
+      font-size:18px;
+      line-height:1.8;
+      color:#555;
+      margin-bottom:20px;
+    }
+
+    /* SKILLS */
+
+    .skills{
+      padding:80px;
+      background:#f0f0f0;
+      text-align:center;
+    }
+
+    .skills h2{
+      font-size:42px;
+      margin-bottom:40px;
+    }
+
+    .skill-box{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:20px;
+    }
+
+    .skill{
+      background:white;
+      padding:20px 40px;
+      border-radius:8px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      font-size:20px;
+      transition:0.3s;
+    }
+
+    .skill:hover{
+      transform:translateY(-5px);
+      background:#2d8cff;
+      color:white;
+    }
+    /* RESUME SECTION */
+
+.resume{
+  padding:80px;
+  text-align:center;
+  background:white;
+}
+
+.resume h2{
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+.resume p{
+  font-size:18px;
+  margin-bottom:30px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact{
+  padding:80px;
+  text-align:center;
+  background:#f0f0f0;
+}
+
+.contact h2{
+  font-size:42px;
+  margin-bottom:30px;
+}
+
+.contact p{
+  font-size:20px;
+  margin:15px 0;
+}
+
+
+/* FOOTER */
+
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:25px;
+  font-size:18px;
+}
+#projects {
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+#projects h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project-card h3 {
+    margin: 15px 0 10px;
+    font-size: 20px;
+}
+
+.project-card p {
+    padding: 0 15px 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <h2>My Portfolio</h2>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Skills</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>KIRTHIKA K</h1>
+
+      <p>
+        Passionate Computer Science student with a strong interest in technology and innovation.
+        Skilled in web development and creative problem-solving.
+      </p>
+
+      <a href="#" class="btn">Hire Me</a>
+    </div>
+
+    <img src="profile.jpg" alt="Profile Image">
+
+  </section>
+
+  <!-- ABOUT SECTION -->
+
+  <section class="about">
+
+    <img src="profile.jpg" alt="About Image">
+
+    <div class="about-text">
+
+      <h2>ABOUT ME</h2>
+
+      <div class="line"></div>
+
+      <p>
+        I am a Computer Science student passionate about creating modern and user-friendly websites.
+        I enjoy learning new technologies and building creative digital projects.
+      </p>
+
+      <p>
+        My interests include web development, UI design, and innovative technologies.
+        I am always eager to improve my skills and gain practical experience.
+      </p>
+
+      <a href="#" class="btn">Download Resume</a>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS SECTION -->
+
+  <section class="skills">
+
+    <h2>MY SKILLS</h2>
+
+    <div class="skill-box">
+
+      <div class="skill">HTML and CSS</div>
+      <div class="skill">python</div>
+      <div class="skill">Basic UI/UX Design</div>
+      <div class="skill">Time Management</div>
+      <div class="skill">Communication and creativity </div>
+      <div class="skill">Research & Innovation</div>
+
+    </div>
+
+  </section>
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <img src="project1.jpg" alt="Project 1">
+            <h3>WEATHER FORCASTING APP</h3>
+            <p>Developed a project on weather forecasting app using API in pycharm.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="project2.jpg" alt="Project 2">
+            <h3>SMART REFRIGERATOR </h3>
+            <p>ASmart Refrigerator System aimed at making food management smarter and more efficient.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="project3.jpg" alt="Project 3">
+            <h3>SMART CLOTH DRYER </h3>
+            <p>All season portable clothes drying solution using controlled Heated Airflow Technique</p>
+        </div>
+
+    </div>
+</section>
+  <!-- RESUME SECTION -->
+
+<section class="resume">
+
+  <h2>MY RESUME</h2>
+
+  <p>You can download my resume in PDF format below.</p>
+
+  <a href="resume.pdf" download class="btn">Download Resume</a>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact">
+
+  <h2>CONTACT ME</h2>
+
+  <p>Email: kirthikasangee@gmail.com</p>
+
+  <p>Phone: +91 9489346399</p>
+
+  <p>Location: Chennai, India</p>
+
+</section>
+
+
+<!-- FOOTER SECTION -->
+
+<footer>
+
+  <p>© 2026 Kirthika K | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
+```
